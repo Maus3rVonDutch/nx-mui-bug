@@ -44,9 +44,6 @@
   ],
   "references": [
     {
-      "path": "../../libs/my-project/module2/feature"
-    },
-    {
       "path": "../../libs/my-project/module1/feature"
     }
   ]

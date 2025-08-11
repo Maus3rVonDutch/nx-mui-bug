@@ -1,5 +1,4 @@
 import {FeatureLib1} from '@mui-bug/module1/feature';
-import {FeatureLib2} from '@mui-bug/module2/feature';
 import styles from './page.module.css';
 
 
@@ -13,7 +12,6 @@ export default function Index() {
     <div className={styles.page}>
       
     <FeatureLib1/>  
-    <FeatureLib2/>
     </div>
       );
 };

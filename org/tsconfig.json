@@ -7,19 +7,10 @@
       "path": "./libs/my-project/module1/feature"
     },
     {
-      "path": "./libs/my-project/module2/feature"
-    },
-    {
       "path": "./libs/my-project/module1/ui"
     },
     {
-      "path": "./libs/my-project/module2/ui"
-    },
-    {
       "path": "./apps/org"
-    },
-    {
-      "path": "./libs/my-project/shared/ui"
     }
   ]
 }

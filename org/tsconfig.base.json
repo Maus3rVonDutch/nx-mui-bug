@@ -28,15 +28,6 @@
       ],
       "@mui-bug/module1/ui": [
         "libs/my-project/module1/ui/src/index.ts"
-      ],
-      "@mui-bug/module2/feature": [
-        "libs/my-project/module2/feature/src/index.ts"
-      ],
-      "@mui-bug/module2/ui": [
-        "libs/my-project/module2/ui/src/index.ts"
-      ],
-      "@mui-bug/shared/ui": [
-        "libs/my-project/shared/ui/src/index.ts"
       ]
     }
   }
