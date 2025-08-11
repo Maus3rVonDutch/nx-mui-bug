@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": [
+      "es2022"
+    ],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "customConditions": [
+      "development"
+    ],
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@mui-bug/module1/feature": [
+        "libs/my-project/module1/feature/src/index.ts"
+      ],
+      "@mui-bug/module1/ui": [
+        "libs/my-project/module1/ui/src/index.ts"
+      ],
+      "@mui-bug/module2/feature": [
+        "libs/my-project/module2/feature/src/index.ts"
+      ],
+      "@mui-bug/module2/ui": [
+        "libs/my-project/module2/ui/src/index.ts"
+      ]
+    }
+  }
+}
