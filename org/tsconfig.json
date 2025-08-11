@@ -17,6 +17,9 @@
     },
     {
       "path": "./apps/org"
+    },
+    {
+      "path": "./libs/my-project/shared/ui"
     }
   ]
 }

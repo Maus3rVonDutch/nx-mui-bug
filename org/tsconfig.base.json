@@ -21,7 +21,6 @@
     "customConditions": [
       "development"
     ],
-    "rootDir": ".",
     "baseUrl": ".",
     "paths": {
       "@mui-bug/module1/feature": [
@@ -35,6 +34,9 @@
       ],
       "@mui-bug/module2/ui": [
         "libs/my-project/module2/ui/src/index.ts"
+      ],
+      "@mui-bug/shared/ui": [
+        "libs/my-project/shared/ui/src/index.ts"
       ]
     }
   }
